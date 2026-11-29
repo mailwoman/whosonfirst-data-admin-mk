@@ -9,6 +9,19 @@
     "geom:bbox":"21.27169,41.98432,21.27169,41.98432",
     "geom:latitude":41.98432,
     "geom:longitude":21.27169,
+    "gn:admin1_code":"F6",
+    "gn:admin2_code":"90",
+    "gn:asciiname":"Gorna Arnakija",
+    "gn:country_code":"MK",
+    "gn:dem":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12166944,
+    "gn:latitude":41.98432,
+    "gn:longitude":21.27169,
+    "gn:modification_date":"2020-06-07",
+    "gn:name":"Gorna Arnakija",
+    "gn:timezone":"Europe/Skopje",
     "iso:country":"MK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674205 (Saraj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12166944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12166944"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041505,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932882,
     "wof:name":"Gorna Arnakija",
     "wof:parent_id":85674205,
     "wof:placetype":"locality",
