@@ -9,6 +9,19 @@
     "geom:bbox":"21.45833,42.01444,21.45833,42.01444",
     "geom:latitude":42.01444,
     "geom:longitude":21.45833,
+    "gn:admin1_code":"F6",
+    "gn:admin2_code":"C8",
+    "gn:asciiname":"Zelezara",
+    "gn:country_code":"MK",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":833264,
+    "gn:latitude":42.01444,
+    "gn:longitude":21.45833,
+    "gn:modification_date":"2023-01-31",
+    "gn:name":"Zelezara",
+    "gn:timezone":"Europe/Skopje",
     "iso:country":"MK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674297 (Gazi Baba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 833264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/833264"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041502,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932882,
     "wof:name":"Zelezara",
     "wof:parent_id":85674297,
     "wof:placetype":"locality",
